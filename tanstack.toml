@@ -1,0 +1,12 @@
+# TanStack
+[colors]
+foreground = "#F3F3F3"
+background = "#0F2A35"
+cursor_bg = "#F3F3F3"
+cursor_border = "#F3F3F3"
+cursor_fg = "#0F2A35"
+selection_bg = "#1E4555"
+selection_fg = "#F3F3F3"
+
+ansi = ["#0A1D25", "#D05952", "#6AAB2E", "#E7E659", "#BA704B", "#D05952", "#50B195", "#F3F3F3"]
+brights = ["#3B7E9F", "#E06A62", "#7FC040", "#F0F070", "#D08A5F", "#E07066", "#65C8A8", "#FFFFFF"]
